@@ -1,0 +1,150 @@
+:root {
+  --bg: #ffffff;
+  --fg: #1c1c1e;
+  --muted: #6b6b70;
+  --line: #e3e3e6;
+  --accent: #0a7cff;
+  --card: #f7f7f8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #131315;
+    --fg: #ececee;
+    --muted: #9a9aa0;
+    --line: #2c2c30;
+    --accent: #4da2ff;
+    --card: #1c1c1f;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 2.5rem 1.25rem 4rem;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+    "Pretendard", "Malgun Gothic", system-ui, sans-serif;
+  line-height: 1.75;
+  font-size: 17px;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 1.9rem;
+  line-height: 1.35;
+  margin: 0 0 0.4rem;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin: 2.4rem 0 0.7rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--line);
+  letter-spacing: -0.01em;
+}
+
+h2:first-of-type { border-top: none; padding-top: 0; }
+
+h3 {
+  font-size: 1.02rem;
+  margin: 1.6rem 0 0.4rem;
+  letter-spacing: -0.01em;
+}
+
+h3 + p { margin-top: 0; }
+
+p, li { color: var(--fg); }
+
+.meta {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin: 0 0 2rem;
+}
+
+.lead {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1rem 1.15rem;
+  margin: 0 0 2rem;
+}
+
+.lead p { margin: 0; }
+
+a { color: var(--accent); }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  font-size: 0.95rem;
+  display: block;
+  overflow-x: auto;
+}
+
+th, td {
+  text-align: left;
+  padding: 0.6rem 0.8rem;
+  border-bottom: 1px solid var(--line);
+  white-space: nowrap;
+}
+
+th {
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+td:last-child, th:last-child { white-space: normal; }
+
+ul { padding-left: 1.2rem; }
+li { margin: 0.3rem 0; }
+
+code {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 0.1rem 0.35rem;
+  font-size: 0.88em;
+}
+
+.apps {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+}
+
+.apps li {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1.1rem 1.25rem;
+  margin: 0 0 0.9rem;
+  background: var(--card);
+}
+
+.apps strong { font-size: 1.05rem; }
+.apps .desc { color: var(--muted); font-size: 0.92rem; margin: 0.15rem 0 0.6rem; }
+.apps a { margin-right: 1rem; font-size: 0.95rem; }
+
+nav.back {
+  margin: 0 0 1.5rem;
+  font-size: 0.92rem;
+}
+
+footer {
+  margin-top: 3.5rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.87rem;
+}
